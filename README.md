@@ -207,4 +207,4 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) file for
 
 ---
 
-**Made with ❤️ by the FrameForge team**
+**Made with ❤️ by the 3bube**
